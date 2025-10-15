@@ -1,0 +1,209 @@
+/*GRID DE CARDS "Sobre"*/
+.cards-container {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 30px;
+  justify-items: center;
+}
+
+
+/*CARD BASE */
+.card {
+  background: #1a2345;
+  border-radius: 16px;
+  padding: 25px;
+  width: 85%;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.3);
+  transition: all 0.4s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+
+/*CARD 1 — MOVIMENTO 3D*/
+.card-3d:hover {
+  transform: rotateY(8deg) rotateX(4deg) scale(1.05);
+  box-shadow: 0 15px 30px rgba(0,0,0,0.6);
+}
+
+
+/*CARD 2 — FLUTUANTE*/
+.card-float {
+  animation: flutuar 3s ease-in-out infinite;
+}
+
+
+@keyframes flutuar {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-10px); }
+}
+
+
+/*CARD 3 — BRILHO*/
+.card-glow:hover {
+  box-shadow: 0 0 25px 4px #724daa;
+  transform: scale(1.05);
+}
+
+
+.card-slide:hover .content {
+  bottom: 0;
+}
+
+
+/*TEXTO*/
+.card h3 {
+  color: #00bfff;
+  margin-bottom: 10px;
+  font-size: 1.3em;
+}
+
+
+.card p {
+  color: #ddd;
+  font-size: 0.95em;
+  line-height: 1.5em;
+}
+
+
+/*RESPONSIVIDADE "Sobre"*/
+@media (max-width: 750px) {
+  .cards-container {
+    grid-template-columns: 1fr;
+  }
+  .card {
+    width: 100%;
+  }
+}
+
+
+/*DEPOIMENTOS*/
+section.depoimentos {
+  max-width: 1100px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+
+.depoimentos h2 {
+  color: #00bfff;
+  font-size: 2.3em;
+  margin-bottom: 10px;
+}
+
+
+.depoimentos p.intro {
+  color: #ccc;
+  margin-bottom: 40px;
+}
+
+
+/*GRID DEPOIMENTOS*/
+.depoimentos-container {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 30px;
+  justify-items: center;
+}
+
+
+/*CARD DEPOIMENTO*/
+.depoimento {
+  background: #1a2345;
+  border-radius: 15px;
+  padding: 25px;
+  width: 85%;
+  max-width: 500px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.4);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  text-align: center;
+}
+
+
+.depoimento:hover {
+  transform: scale(1.05);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.6);
+}
+
+
+.depoimento p {
+  font-size: 1.05em;
+  color: #ddd;
+  margin-bottom: 15px;
+  line-height: 1.6em;
+}
+
+
+.depoimento h4 {
+  color: #00bfff;
+  font-weight: 600;
+}
+
+
+/*RESPONSIVIDADE "Depoimento"*/
+@media (max-width: 750px) {
+  .depoimentos-container {
+    grid-template-columns: 1fr;
+  }
+  .depoimento {
+    width: 100%;
+  }
+}
+
+
+/*CONTAINER DOS CARDS "blog"*/
+.blog-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 25px;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+
+/*CARD*/
+.blog-card {
+  background: #1a2345;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.4);
+}
+
+
+.blog-card img {
+  width: 100%;
+  border-radius: 8px;
+  margin-bottom: 15px;
+}
+
+
+.blog-card h2 {
+  color: #00bfff;
+  font-size: 1.3em;
+  margin-bottom: 10px;
+}
+
+
+.blog-card p {
+  color: #ccc;
+  font-size: 0.95em;
+  line-height: 1.5em;
+}
+
+
+/*BOTÃO*/
+.blog-card a {
+  display: inline-block;
+  margin-top: 10px;
+  padding: 8px 15px;
+  background-color: #00bfff;
+  color: #0e162f;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+
+.blog-card a:hover {
+  background-color: #0095cc;
+}

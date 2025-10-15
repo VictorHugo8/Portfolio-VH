@@ -1,0 +1,296 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(135deg, #13225f, #242e4c);
+  color: #fff;
+  padding: 40px 20px;
+}
+
+
+main {
+  flex: 0;
+  text-align: center;
+  padding: 50px 20px;
+}
+
+
+main h2 {
+  color: #00bfff;
+}
+
+
+h1 {
+  text-align: center;
+  margin-bottom: 40px;
+  font-size: 2.2em;
+  letter-spacing: 1px;
+}
+
+
+section {
+  max-width: 1100px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+
+h2 {
+  font-size: 2.2em;
+  color: #00bfff;
+  margin-bottom: 15px;
+}
+
+
+p {
+  color: #ccc;
+  margin-bottom: 35px;
+}
+
+
+footer {
+  background-color: #13225f;
+  color: white;
+  text-align: center;
+  padding: 15px 0;
+  position:relative;
+  width: 100%;
+  box-shadow: 0 -3px 10px rgba(0,0,0,0.3);
+}
+
+
+.home {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 40px;
+  padding: 60px 10%;
+  font-family: Snell Roundhand, cursive;
+}
+
+
+.home img {
+  width: 300px;
+  height: 300px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid #392485;
+  box-shadow: 0 0 15px rgba(2, 31, 41, 0.3);
+}
+
+
+.home-texto {
+  max-width: 500px;
+}
+
+
+.home-texto h2 {
+  color: #00bfff;
+  margin-bottom: 10px;
+}
+
+
+.home-texto p {
+  line-height: 1.6;
+  color: #ddd;
+}
+
+
+.container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 25px;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+
+.card {
+  background: #222a44;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+  text-align: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+
+.card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.5);
+}
+
+
+.card-content {
+  padding: 20px;
+}
+
+
+.card-content h3 {
+  font-size: 20px;
+  margin-bottom: 8px;
+  color: #00bfff;
+}
+
+
+.card-content p {
+  font-size: 14px;
+  color: #ddd;
+  margin-bottom: 15px;
+}
+
+
+.contatos {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+  margin-bottom: 40px;
+}
+
+
+.contato-item {
+  background: #1c2340;
+  padding: 20px;
+  border-radius: 12px;
+  width: 220px;
+  transition: transform 0.3s;
+}
+
+
+.contato-item:hover {
+  transform: translateY(-8px);
+  background: #2a3570;
+}
+
+
+.contato-item h3 {
+  margin-bottom: 8px;
+  color: #00bfff;
+}
+
+
+.contato-item a {
+  color: #fff;
+  text-decoration: none;
+}
+
+
+.contato-item a:hover {
+  text-decoration: underline;
+}
+
+/* Parte do formulario de contato */
+form {
+  background: #1c2340;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.4);
+  max-width: 600px;
+  margin: 0 auto;
+  text-align: left;
+}
+
+
+label {
+  display: block;
+  margin-bottom: 5px;
+  color: #00bfff;
+  font-weight: 500;
+}
+
+
+input, textarea {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 20px;
+  border: none;
+  border-radius: 8px;
+  font-family: inherit;
+  font-size: 15px;
+}
+
+
+textarea {
+  resize: none;
+}
+
+
+button {
+  width: 100%;
+  padding: 12px;
+  background: #00bfff;
+  border: none;
+  border-radius: 8px;
+  color: white;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: #00bfff 0.3s;
+}
+
+
+button:hover {
+  background: #008ecc;
+}
+
+
+/*MENU*/
+nav {
+  background-color: #13225f;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 25px;
+  box-shadow: 0 -3px 10px rgba(0,0,0,0.3);
+}
+
+
+/*Logo*/
+.logo {
+  font-size: 1.4em;
+  font-weight: 600;
+  color: #00bfff;
+}
+
+
+/*Links*/
+.nav-links {
+  display: flex;
+  gap: 20px;
+}
+
+
+.nav-links a {
+  text-decoration: none;
+  color: white;
+  font-weight: 500;
+  transition: color 0.3s;
+}
+
+
+.nav-links a:hover {
+  color: #724daa;
+}
+
+
+/*RESPONSIVO do menu*/
+@media (max-width: 700px) {
+  nav {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+
+  .nav-links {
+    flex-direction: column;
+    width: 100%;
+    gap: 10px;
+    margin-top: 10px;
+  }
+}
